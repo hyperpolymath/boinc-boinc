@@ -8,7 +8,7 @@ denojs = "latest"
 # Package managers
 pnpm = "latest"
 cargo = "latest"
-go-task = "latest"
+just = "latest"
 
 # Formatting & Linting
 shfmt = "latest"
@@ -29,15 +29,11 @@ gnu-grep = "latest"
 [env]
 # Common environment variables
 
-# Task runner alias
-[alias]
-task = "go-task"
-
 [tasks.build]
-run = "cargo build --release --manifest-path rust-parser/Cargo.toml"
+run = "just build"
 
 [tasks.test]
-run = "cargo test --manifest-path rust-parser/Cargo.toml"
+run = "just test"
 
 [tasks.lint]
 run = "bun install --frozen-lockfile && bunx --no-install --bun prettier --check ."
