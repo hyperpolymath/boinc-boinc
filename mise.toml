@@ -30,10 +30,10 @@ gnu-grep = "latest"
 # Common environment variables
 
 [tasks.build]
-run = "cargo build --release --manifest-path rust-parser/Cargo.toml"
+run = "just build"
 
 [tasks.test]
-run = "cargo test --manifest-path rust-parser/Cargo.toml"
+run = "just test"
 
 [tasks.lint]
 run = "bun install --frozen-lockfile && bunx --no-install --bun prettier --check ."
